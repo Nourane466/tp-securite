@@ -1,0 +1,50 @@
+=== TEST: vigenere_court ===
+
+CIPHERTEXT (extrait):
+EP QGDWCRI FZMV PXTP EUDIB WSPR TQFV SFI N LRCWCUP HG GMIPRGCI HZREEMQYRG NSTCIEEIOPRV WI RCSICEOXI FZMV CIVCSWGIT WE EWI RCSDLFNP IV AVQASUPV WY XGIXG NPCTV NTWKMPG ASWC YP SYOLMP
+
+=== TOP 5 CÉSAR ===
+
+#1  shift=4  score=3.68  details={'ngram_hits': 5, 'dict_hits': 2, 'dict_ratio': 0.069, 'rare_penalty': 10, 'junk_penalty': 0, 'score': 3.68, 'dict_size': 654}
+AL MCZSYNE BVIR LTPL AQZEX SOLN PMBR OBE J HNYSYQL DC CIELNCYE DVNAAIMUNC JOPYEAAEKLNR SE NYOEYAKTE BVIR YERYOSCEP SA ASE NYOZHBJL ER WRMWOQLR SU TCETC JLYPR JPSGILC WOSY UL OUKHIL
+
+#2  shift=15  score=-9.50  details={'ngram_hits': 8, 'dict_hits': 0, 'dict_ratio': 0.0, 'rare_penalty': 17, 'junk_penalty': 0, 'score': -9.5, 'dict_size': 654}
+PA BROHNCT QKXG AIEA PFOTM HDAC EBQG DQT Y WCNHNFA SR RXTACRNT SKCPPXBJCR YDENTPPTZACG HT CNDTNPZIT QKXG NTGNDHRTE HP PHT CNDOWQYA TG LGBLDFAG HJ IRTIR YANEG YEHVXAR LDHN JA DJZWXA
+
+#3  shift=13  score=-10.00  details={'ngram_hits': 1, 'dict_hits': 0, 'dict_ratio': 0.0, 'rare_penalty': 8, 'junk_penalty': 0, 'score': -10.0, 'dict_size': 654}
+RC DTQJPEV SMZI CKGC RHQVO JFCE GDSI FSV A YEPJPHC UT TZVCETPV UMERRZDLET AFGPVRRVBCEI JV EPFVPRBKV SMZI PVIPFJTVG JR RJV EPFQYSAC VI NIDNFHCI JL KTVKT ACPGI AGJXZCT NFJP LC FLBYZC
+
+#4  shift=17  score=-12.50  details={'ngram_hits': 2, 'dict_hits': 0, 'dict_ratio': 0.0, 'rare_penalty': 11, 'junk_penalty': 0, 'score': -12.5, 'dict_size': 654}
+NY ZPMFLAR OIVE YGCY NDMRK FBYA CZOE BOR W UALFLDY QP PVRYAPLR QIANNVZHAP WBCLRNNRXYAE FR ALBRLNXGR OIVE LRELBFPRC FN NFR ALBMUOWY RE JEZJBDYE FH GPRGP WYLCE WCFTVYP JBFL HY BHXUVY
+
+#5  shift=14  score=-17.50  details={'ngram_hits': 4, 'dict_hits': 0, 'dict_ratio': 0.0, 'rare_penalty': 17, 'junk_penalty': 0, 'score': -17.5, 'dict_size': 654}
+QB CSPIODU RLYH BJFB QGPUN IEBD FCRH ERU Z XDOIOGB TS SYUBDSOU TLDQQYCKDS ZEFOUQQUABDH IU DOEUOQAJU RLYH OUHOEISUF IQ QIU DOEPXRZB UH MHCMEGBH IK JSUJS ZBOFH ZFIWYBS MEIO KB EKAXYB
+
+=== TOP VIGENERE ===
+
+#1  key=CLE  score=128.07  details={'ngram_hits': 33, 'dict_hits': 15, 'dict_ratio': 0.517, 'rare_penalty': 2, 'junk_penalty': 0, 'score': 128.07, 'dict_size': 654, 'tested_len': 3, 'key_len': 3, 'key': 'CLE', 'method': 'VIGENERE'}
+CE MESSAGE DOIT ETRE ASSEZ LONG POUR QUE L ANALYSE DE VIGENERE FONCTIONNE CORRECTEMENT LE PROGRAMME DOIT RETROUVER LA CLE PROBABLE ET PROPOSER UN TEXTE CLAIR LISIBLE POUR UN HUMAIN
+
+#2  key=EUTOXZYEAA  score=32.01  details={'ngram_hits': 14, 'dict_hits': 3, 'dict_ratio': 0.103, 'rare_penalty': 6, 'junk_penalty': 0, 'score': 32.01, 'dict_size': 654, 'tested_len': 10, 'key_len': 10, 'key': 'EUTOXZYEAA', 'method': 'VIGENERE'}
+AV XSGXENI FVSC BAUR AUDEH DESS VMFV OLP Z OSESCUL NN SPJRNGCE NGDHFOMYRC TZFFJGAIOLXC IL SEOICAUEU IAOR CIRIZIJJV SE ESO YOVENBNP EB HHTBUQPV SE ESLYI JPCPB UFZLOLG AOCJ KS TAKLML
+
+#3  key=AKBXLOADONP  score=29.51  details={'ngram_hits': 12, 'dict_hits': 3, 'dict_ratio': 0.103, 'rare_penalty': 5, 'junk_penalty': 0, 'score': 29.51, 'dict_size': 654, 'tested_len': 11, 'key_len': 11, 'key': 'AKBXLOADONP', 'method': 'VIGENERE'}
+EF PJSICOU SKML OAIB ERPVM WIOU ICFS EST N BQFLOUM TT RMYOUVOI ELEPECPBGS NPFPTEUHREDV TU ENSYBHDJI CLZG CYUFHIGFF JP EMH UREDIRAA IL ZYFMSRBI HY NFLMS NMOGG NJVNBBG XEJN YF RBDXMM
+
+#4  key=REEAKIXR  score=22.01  details={'ngram_hits': 9, 'dict_hits': 3, 'dict_ratio': 0.103, 'rare_penalty': 6, 'junk_penalty': 0, 'score': 22.01, 'dict_size': 654, 'tested_len': 8, 'key_len': 8, 'key': 'REEAKIXR', 'method': 'VIGENERE'}
+NL MGTOFAR BVML HACY AQDYT ZBYN PQVN VOR J HRSOFDY DC GCASAPYE HPJHNVMURW FVCLEAEYGSAE SE RSKLLNKTI VRPE LERCIOJRC SA EMA ULBZHFDH LE JRMAIMSE FU TGYPJ WYYPV DLZTVLC AIOF HY OUOBES
+
+#5  key=AEUENEE  score=21.18  details={'ngram_hits': 13, 'dict_hits': 2, 'dict_ratio': 0.069, 'rare_penalty': 9, 'junk_penalty': 0, 'score': 21.18, 'dict_size': 654, 'tested_len': 7, 'key_len': 7, 'key': 'AEUENEE', 'method': 'VIGENERE'}
+EL WCQSYRE LVZR LXPV AHZEB SYLE PMFR YBV J HRYCYHL DG CSECNCCE NVEAAMMENT JOTYOAREKPNB SV NYSEIABTE FVSR PERCOCCVP SE ACE EYODHLJC ER ARWWFQLV SE TTETG JVYGR JTSQICC WSSI UC OUOHSL
+
+==============================
+=== DECISION FINALE (AUTO) ===
+==============================
+Confiance: MOYENNE
+Solution retenue: VIGENERE | key=CLE | score=128.07
+Justification: Type probable: Vigenère (longueurs testées; retenue key_len=3 (testée=3). Score=128.07 | dict_ratio=0.517 (hits=15) | ngram_hits=33 | pénalités rare=2, junk=0.
+
+--- TEXTE CLAIR (meilleur candidat) ---
+CE MESSAGE DOIT ETRE ASSEZ LONG POUR QUE L ANALYSE DE VIGENERE FONCTIONNE
+CORRECTEMENT LE PROGRAMME DOIT RETROUVER LA CLE PROBABLE ET PROPOSER UN TEXTE
+CLAIR LISIBLE POUR UN HUMAIN

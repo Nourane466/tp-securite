@@ -1,0 +1,34 @@
+=== TEST: cesar_court ===
+
+CIPHERTEXT (extrait):
+OH SURMHW HVW XQ WHVW GH FUBSWDQDOBVH
+
+=== TOP 5 CÉSAR ===
+
+#1  shift=3  score=102.71  details={'ngram_hits': 8, 'dict_hits': 5, 'dict_ratio': 0.714, 'rare_penalty': 0, 'junk_penalty': 0, 'score': 102.71, 'dict_size': 654}
+LE PROJET EST UN TEST DE CRYPTANALYSE
+
+#2  shift=12  score=13.84  details={'ngram_hits': 2, 'dict_hits': 1, 'dict_ratio': 0.143, 'rare_penalty': 5, 'junk_penalty': 0, 'score': 13.84, 'dict_size': 654}
+CV GIFAVK VJK LE KVJK UV TIPGKRERCPJV
+
+#3  shift=13  score=12.84  details={'ngram_hits': 0, 'dict_hits': 1, 'dict_ratio': 0.143, 'rare_penalty': 3, 'junk_penalty': 0, 'score': 12.84, 'dict_size': 654}
+BU FHEZUJ UIJ KD JUIJ TU SHOFJQDQBOIU
+
+#4  shift=20  score=12.84  details={'ngram_hits': 0, 'dict_hits': 1, 'dict_ratio': 0.143, 'rare_penalty': 3, 'junk_penalty': 0, 'score': 12.84, 'dict_size': 654}
+UN YAXSNC NBC DW CNBC MN LAHYCJWJUHBN
+
+#5  shift=18  score=1.00  details={'ngram_hits': 2, 'dict_hits': 0, 'dict_ratio': 0.0, 'rare_penalty': 2, 'junk_penalty': 0, 'score': 1.0, 'dict_size': 654}
+WP ACZUPE PDE FY EPDE OP NCJAELYLWJDP
+
+=== TOP VIGENERE ===
+Note: Vigenère non testé (texte trop court / pas assez de lettres).
+
+==============================
+=== DECISION FINALE (AUTO) ===
+==============================
+Confiance: MOYENNE
+Solution retenue: CAESAR | shift=3 | score=102.71
+Justification: Type probable: César (26 décalages testés). Score=102.71 | dict_ratio=0.714 (hits=5) | ngram_hits=8 | pénalités rare=0, junk=0.
+
+--- TEXTE CLAIR (meilleur candidat) ---
+LE PROJET EST UN TEST DE CRYPTANALYSE

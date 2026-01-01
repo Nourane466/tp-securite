@@ -1,0 +1,1 @@
+Ce message doit etre assez long pour que l analyse de Vigenere fonctionne correctement. Le programme doit retrouver la cle probable et proposer un texte clair lisible pour un humain.

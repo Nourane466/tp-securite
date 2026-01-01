@@ -1,0 +1,1 @@
+Ce texte est volontairement plus long afin de fournir assez de statistiques pour l analyse. Le programme doit tester plusieurs hypotheses, evaluer la qualite linguistique et choisir la solution la plus credible. Nous repetons quelques phrases pour obtenir un message plus long et stable. Ce texte est volontairement plus long afin de fournir assez de statistiques pour l analyse.
